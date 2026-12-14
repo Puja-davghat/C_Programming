@@ -1,7 +1,7 @@
 ///////////////////////////////////////////////////////
 //     Funtion name :   Display
 //     Description  :   recursion print pattern
-//     output       :   1   2   3   4   5   
+//     output       :  5    4   3   2   1   
 //     Author       :   Puja Anil Davghat
 //     Date         :   14/12/2026
 // 
@@ -11,12 +11,12 @@
 void Display()
 {
 
-    static int iCnt = 1;
+    static int iCnt = 5;
 
-    if(iCnt <= 5)
+    if(iCnt >= 1)
     {
         printf("%d\t",iCnt);
-        iCnt++;
+        iCnt--;
         
         Display();
     }
