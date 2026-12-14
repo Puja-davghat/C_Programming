@@ -18,7 +18,6 @@ void DigitsSum(int Arr[], int iLength)
     {
         iNo = Arr[iCnt];
         iSum = 0;
-
         while(iNo != 0)
         {
             iDigit = iNo % 10;
