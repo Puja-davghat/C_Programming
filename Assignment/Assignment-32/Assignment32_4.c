@@ -10,7 +10,6 @@
 
 void Display()
 {
-
     static int iCnt = 'A';
 
     if(iCnt <= 'F')
