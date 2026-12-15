@@ -1,8 +1,8 @@
 ///////////////////////////////////////////////////////
-//     Funtion name :   Mult
+//     Funtion name :   
 //     Description  :   return the Smallest digit in Number.
-//     intput       :   899654
-//     output       :   Largest Digit in Number is : 9
+//     intput       :   9880133
+//     output       :   Smallest Digit in Number is : 0
 //     Author       :   Puja Anil Davghat
 //     Date         :   15/12/2026
 // 
