@@ -1,7 +1,7 @@
 
 ///////////////////////////////////////////////////////
 //     Funtion name :   Fact
-//     Description  :   recursion retrun the sfactorial of Number
+//     Description  :   recursion retrun the factorial of Number
 //     intput       :   7
 //     output       :   5040
 //     Author       :   Puja Anil Davghat
