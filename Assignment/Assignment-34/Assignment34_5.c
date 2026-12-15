@@ -13,11 +13,6 @@
 #include<stdlib.h>
 
 
-
-#include<stdio.h>
-#include<stdlib.h>
-
-
 int Mult(int iNo)
 {
   static int iMul = 1;
