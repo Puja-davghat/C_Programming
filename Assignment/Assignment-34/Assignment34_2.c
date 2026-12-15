@@ -21,7 +21,7 @@ int Sum(int iNo)
     if(iNo  != 0)
     {
 
-       iDigit = iNo % 10;
+      iDigit = iNo % 10;
        iSum = iSum + iDigit;
        iNo = iNo / 10;
         

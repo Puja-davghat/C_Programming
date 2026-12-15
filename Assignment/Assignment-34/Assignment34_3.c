@@ -1,9 +1,9 @@
 
 ///////////////////////////////////////////////////////
-//     Funtion name :   Sum
-//     Description  :   recursion retrun the summation of digit
-//     intput       :   879
-//     output       :   24
+//     Funtion name :   Strlen
+//     Description  :   Display the Count of number of Character in String
+//     intput       : Enter the String :      PujaDavghat
+//     output       :   11
 //     Author       :   Puja Anil Davghat
 //     Date         :   15/12/2026
 // 
@@ -13,34 +13,34 @@
 #include<stdlib.h>
 
 
-int Sum(int iNo)
+int Strlen(char *Str)
 {
-  static int iSum = 0;
-  static int iDigit = 0 ;
+  static int iCnt = 0;
+ 
 
-    if(iNo  != 0)
+    if(*Str != '\0')
     {
 
-       iDigit = iNo % 10;
-       iSum = iSum + iDigit;
-       iNo = iNo / 10;
+       Str++;
+       iCnt++;
         
-        Sum(iNo );
+        Strlen(Str );
     }
-    return iSum;
+    return iCnt;
     
 }
 
 int main()
 {
 
-    int iValue = 0, iRet= 0;
+    int iRet= 0;
+    char Arr[20];
  
 
-    printf("Enter the Number :\n");
-    scanf("%d",&iValue);
+    printf("Enter the String :\n");
+    scanf("%s",&Arr);
     
-  iRet =  Sum(iValue);
+  iRet =  Strlen(Arr);
 
   printf("%d",iRet);
     return EXIT_SUCCESS;
